@@ -1,0 +1,39 @@
+Paper_Data/Trial_1, DDN - 100 Samples
+Paper_Data/Trial_2, DDN - 200 Samples
+Paper_Data/Trial_3, DDN - 300 Samples
+Paper_Data/Trial_4, DDN - 400 Samples
+Paper_Data/Trial_5, DDN - 100 Samples
+Paper_Data/Trial_6, DDN - 200 Samples
+Paper_Data/Trial_7, DDN - 300 Samples
+Paper_Data/Trial_8, DDN - 400 Samples
+Paper_Data/Trial_9, DNN - 500 Samples
+Paper_Data/Trial_10, PINN - 100 Samples
+Paper_Data/Trial_11, PINN - 200 Samples
+Paper_Data/Trial_12, PINN - 300 Samples
+Paper_Data/Trial_13, PINN - 400 Samples
+Paper_Data/Trial_14, PINN - 100 Samples
+Paper_Data/Trial_15, PINN - 200 Samples
+Paper_Data/Trial_16, PINN - 300 Samples
+Paper_Data/Trial_17, PINN - 400 Samples
+Paper_Data/Trial_18, PINN - 500 Samples
+Paper_Data/Trial_19, PINN Weighted - 200 Samples
+Paper_Data/Trial_20, PINN Weighted - 400 Samples
+Paper_Data/Trial_21, PINN Weighted - 200 Samples
+Paper_Data/Trial_22, PINN Weighted - 400 Samples
+Paper_Data/Trial_23, PINN Weighted - 500 Samples
+Paper_Data/Trial_24, DeepONet - 100 Samples
+Paper_Data/Trial_25, DeepONet - 200 Samples
+Paper_Data/Trial_26, DeepONet - 300 Samples
+Paper_Data/Trial_27, DeepONet - 400 Samples
+Paper_Data/Trial_28, DeepONet - 100 Samples
+Paper_Data/Trial_29, DeepONet - 200 Samples
+Paper_Data/Trial_30, DeepONet - 300 Samples
+Paper_Data/Trial_31, DeepONet - 400 Samples
+Paper_Data/Trial_32, DeepONet - 500 Samples
+Paper_Data/Trial_33, DeepONet W. - 200 Samples
+Paper_Data/Trial_34, DeepONet W. - 400 Samples
+Paper_Data/Trial_35, DeepONet W. - 400 Samples
+Paper_Data/Trial_36, DeepONet W. - 400 Samples
+Paper_Data/Trial_37, DeepONet W. - 400 Samples
+Paper_Data/Trial_38, DeepONet - 400 Samples Bw = 1e7
+Paper_Data/Trial_38, DeepONet - 400 Samples Bw = 1e8

@@ -1,0 +1,25 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: UQPINN
+message: >-
+  If you use this dataset, please cite it using the metadata
+  from this file.
+type: dataset
+authors:
+  - given-names: Noah
+    family-names: Wade
+    email: noah.s.wade2.ctr@us.navy.mil
+    affiliation: >-
+      ASEE Postdoctoral Associate, US Naval Research
+      Laboratory
+  - given-names: Kirubel
+    family-names: Teferra
+    email: kirubel.teferra.civ@us.navy.mil
+    affiliation: US Naval Research Laboratory
+repository-code: 'https://github.com/USNavalResearchLaboratory/UQPINN'
+abstract: >-
+  Code accompanying manuscript: A numerical study into
+  neural network surrogate model performance for uncertainty
+  propagation
